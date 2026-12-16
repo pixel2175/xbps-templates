@@ -1,6 +1,6 @@
 # Template file for 'ytm-rs'
 pkgname=ytm-rs
-version=2.0.3
+version=0.4.2
 revision=1
 archs="x86_64"
 build_style=fetch
@@ -11,7 +11,7 @@ maintainer="Pixel <mail@pi66.xyz>"
 license="GPL-3.0-only"
 homepage="https://github.com/grapedjuice/ytm-rs"
 distfiles="${homepage}/releases/download/v${version}/ytm-rs-${version}-linux-x86_64.tar.gz"
-checksum=deec141573322c99686bb85b0981bfc25381d97e209b7f084ab259420f804555
+checksum=ac551e0b3d9c1b05610524c6eb3630afb20d67a7456a3890f3ab0608d2c3f5c2
 _autoupdate=github:grapedjuice/ytm-rs
 nostrip=yes
 restricted=yes
