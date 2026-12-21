@@ -1,6 +1,6 @@
 # Template file for 'vesktop'
 pkgname=vesktop
-version=1.7.0
+version=1.7.2
 revision=1
 archs="x86_64"
 build_style=fetch
@@ -9,7 +9,7 @@ nostrip=yes
 
 _archive="vesktop-${version}.tar.gz"
 distfiles="https://github.com/Vencord/Vesktop/releases/download/v${version}/${_archive}"
-checksum=9ad00f48ad344ee1d4f01aa7d4f44afb27836a574d13291f279d866055377705
+checksum=488373d9593602d991226b751c70379672f4411ae0142c7e04bbad3bd9a7d50e
 
 depends="gtk+3 nss libnotify libXtst libcxx libatomic alsa-lib dbus-glib xdg-utils"
 short_desc="Alternative Discord client with Vencord support"
