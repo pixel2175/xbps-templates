@@ -1,0 +1,31 @@
+# Template file for 'aeri'
+pkgname=aeri
+version=0.5.2
+revision=1
+archs="x86_64"
+build_style=fetch
+hostmakedepends="tar"
+depends="openssl alsa-lib gtk+3 libwebkit2gtk41 libayatana-appindicator dbus"
+short_desc="Native YouTube Music desktop client"
+maintainer="Pixel <mail@pi66.xyz>"
+license="GPL-3.0-only"
+homepage="https://aerimusic.app/"
+distfiles="https://github.com/grapedjuice/aeri/releases/download/v${version}/aeri-${version}-linux-x86_64.tar.gz"
+checksum=fa248240851998002e4f3295393659794a55952daa78ee00aea2a8ec0178d44e
+replaces="ytm-rs>=0"
+_autoupdate=github:grapedjuice/aeri
+
+do_extract() {
+	tar xzf ${XBPS_SRCDISTDIR}/${pkgname}-${version}/aeri-${version}-linux-x86_64.tar.gz \
+		-C ${wrksrc} --strip-components=1
+}
+
+do_install() {
+	vbin ytm-rs
+	vinstall ytm-rs.desktop 644 usr/share/applications
+	vinstall ytm-rs.png 644 usr/share/icons/hicolor/256x256/apps
+}
+
+post_install() {
+	rmdir ${DESTDIR}/usr/lib
+}
